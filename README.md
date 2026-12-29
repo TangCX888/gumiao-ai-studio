@@ -153,12 +153,15 @@ https://github.com/user-attachments/assets/5f040a6d-9678-4c71-adf2-9730033f3ff7
 
 估喵支持标准 **MCP（Model Context Protocol，模型上下文协议）**，可与 **Claude、Cursor、ChatGPT、Antigravity、Windsurf、豆包、Kimi、腾讯元宝、Coze、Dify** 等外部 AI 助手与工作流平台协同，完成 AI 生图、视频生成、项目素材同步与作品管理。
 
-### 如何获取专属接入配置？
+### 官方接入地址与授权流程
 
-为保障账号与服务安全，接入凭证不在公开文档展示，只需 3 步即可在产品内一键开启：
+- **MCP 服务地址（Streamable HTTP）**：`https://mcp.gumiaoai.com`
+- **Agent 接口说明文档**：`https://mcp.gumiaoai.com/help`
+
+为保障账号与服务安全，个人凭证不在公开文档展示，只需 3 步即可在产品内一键开启：
 
 1. 打开 **「估喵」微信小程序**，前往 **「我的 > 更多 > MCP 与自动化」** 开启授权开关（或登录官网工作台 `https://gumiaoai.com` 查看入口）；
-2. 在页面内**一键复制专属 MCP 接入配置**，粘贴到你使用的 AI 客户端或工作流工具中；
+2. 在页面内**复制你的用户 UID 与专属 MCP 接入配置**，填入上述服务地址 `https://mcp.gumiaoai.com` 并粘贴到你使用的 AI 客户端或工作流工具中；
 3. 首次连接时，在微信小程序弹出的授权通知中**点选 2 位数字验证码**确认即可安全启用，无需填写密码。
 
 ---
@@ -199,6 +202,7 @@ A：不包含。本仓库为官方公开的产品展示与演示素材仓库，�
 ## 八、运营主体与官方链接
 
 - **官网首页**：[https://gumiaoai.com](https://gumiaoai.com)
+- **MCP 服务**：[https://mcp.gumiaoai.com](https://mcp.gumiaoai.com)（[接入文档](https://mcp.gumiaoai.com/help)）
 - **合规协议**：[用户协议](https://gumiaoai.com/terms) · [隐私政策](https://gumiaoai.com/privacy) · [付费服务协议](https://gumiaoai.com/payment-agreement)
 - **公司名称**：合肥市估喵人工智能科技有限公司（Hefei Gumiao AI Technology Co., Ltd.）
 - **办公地址**：安徽省合肥市包河区烟墩街道中国科学技术大学国际金融研究院4号楼509室

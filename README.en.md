@@ -121,15 +121,19 @@ https://github.com/user-attachments/assets/5f040a6d-9678-4c71-adf2-9730033f3ff7
 
 Gumiao supports standard **MCP (Model Context Protocol)** for collaborating with external AI assistants including Claude, Cursor, ChatGPT, Antigravity, Windsurf, Doubao, Kimi, Yuanbao, Coze, and Dify.
 
-To keep user accounts and services secure, connection endpoints and credentials are **not** listed publicly. Enable and copy your personal MCP setup in 3 steps:
+- **MCP Server (Streamable HTTP)**: `https://mcp.gumiaoai.com`
+- **Agent API Docs**: `https://mcp.gumiaoai.com/help`
+
+To keep user accounts secure, personal tokens are **not** listed publicly. Enable and connect in 3 steps:
 
 1. Open the **Gumiao WeChat Mini Program** → **Me > More > MCP & Automation** and toggle automation on (or sign in at `https://gumiaoai.com`);
-2. Copy your dedicated MCP configuration directly inside the app and paste it into your AI client;
+2. Copy your user UID and MCP setup inside the app, connecting to `https://mcp.gumiaoai.com`;
 3. Approve the first-time connection using the **2-digit verification code** pushed to your Mini Program.
 
 ## Official Links & Company
 
 - **Website**: [https://gumiaoai.com](https://gumiaoai.com)
+- **MCP Server**: [https://mcp.gumiaoai.com](https://mcp.gumiaoai.com) ([Docs](https://mcp.gumiaoai.com/help))
 - **Legal**: [Terms](https://gumiaoai.com/terms) · [Privacy](https://gumiaoai.com/privacy) · [Paid Service Agreement](https://gumiaoai.com/payment-agreement)
 - **Company**: Hefei Gumiao AI Technology Co., Ltd.
 - **Address**: Room 509, Building 4, USTC International Finance Institute, Baohe, Hefei, Anhui, China
