@@ -36,13 +36,11 @@
 
 ## 一、产品全景演示
 
+https://github.com/user-attachments/assets/5f040a6d-9678-4c71-adf2-9730033f3ff7
+
 <div align="center">
-  <a href="https://macpro.oss-cn-hangzhou.aliyuncs.com/upload/2026-12-27T11%3A1%3A26/overview-demo-zh-1080p.mp4">
-    <img src="./assets/posters/overview-demo-zh-poster-1080p.jpg" alt="估喵 Gumiao 1080P 产品全景演示封面" width="100%" />
-  </a>
   <p>
-    点击封面观看 <b>1080P 中文全景演示视频</b> ·
-    <a href="https://macpro.oss-cn-hangzhou.aliyuncs.com/upload/2026-12-27T11%3A2%3A25/overview-demo-en-1080p.mp4">English 1080P Demo</a> ·
+    点击上方播放器直接在线观看 <b>估喵全景演示</b> ·
     <a href="https://gumiaoai.com">立即打开官网 gumiaoai.com</a>
   </p>
 </div>

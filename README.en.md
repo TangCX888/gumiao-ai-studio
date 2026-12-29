@@ -23,13 +23,11 @@
 
 ## Overview Demo
 
+https://github.com/user-attachments/assets/5f040a6d-9678-4c71-adf2-9730033f3ff7
+
 <div align="center">
-  <a href="https://macpro.oss-cn-hangzhou.aliyuncs.com/upload/2026-12-27T11%3A2%3A25/overview-demo-en-1080p.mp4">
-    <img src="./assets/posters/overview-demo-en-poster-1080p.jpg" alt="Gumiao 1080P English Product Demo" width="100%" />
-  </a>
   <p>
-    Click to watch the <b>1080P English Overview Demo</b> ·
-    <a href="https://macpro.oss-cn-hangzhou.aliyuncs.com/upload/2026-12-27T11%3A1%3A26/overview-demo-zh-1080p.mp4">中文 1080P 演示</a> ·
+    Play the <b>Gumiao Product Overview Demo</b> directly above ·
     <a href="https://gumiaoai.com">Visit gumiaoai.com</a>
   </p>
 </div>
