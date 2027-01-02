@@ -6,7 +6,9 @@
   <p>
     <a href="./README.md">简体中文</a> ·
     <a href="./README.en.md"><b>English</b></a> ·
-    <a href="https://gumiaoai.com">gumiaoai.com</a>
+    <a href="https://gumiaoai.com">Website</a> ·
+    <a href="https://gumiaoai.com/discover">Discover</a> ·
+    <a href="https://gumiaoai.com/pricing">Pricing</a>
   </p>
 
   <p>
@@ -70,9 +72,9 @@ https://github.com/user-attachments/assets/5f040a6d-9678-4c71-adf2-9730033f3ff7
 
 ## Multimodal Model Matrix & Gallery
 
-- **Image Engines**: **Nano Banana 3** (editorial portraits), **Seedream 5.5** (optical realism), and **native Midjourney parameter control** (`--sref`, `--cref`, `--stylize`), with multi-image references and 4K visual output.
+- **Image Engines**: **Nano Banana 3** (editorial portraits), **Seedream 5.5** (optical realism), and **official China-authorized Midjourney access via Youchuan** with full native parameter control (`--sref`, `--cref`, `--stylize`), multi-image references, and 4K visual output.
 - **Video Engines**: Curated flagship video models supporting text-to-video, image-to-video, first/last frame locking, and reference-guided cinematography.
-- **Audio & Voice**: **Fish Audio** and **Google audio engines** for expressive multi-emotion voiceovers and cinematic ambient soundtracks.
+- **Audio & Voice**: **Fish Audio** and **Google audio engines** for expressive multi-emotion voiceovers and cinematic ambient soundtracks (**complimentary for a limited time**).
 
 <table>
   <tr>
@@ -107,7 +109,7 @@ https://github.com/user-attachments/assets/5f040a6d-9678-4c71-adf2-9730033f3ff7
         <li><b>Mobile Inspiration Feed</b>: Browse community works and creation graphs anywhere</li>
         <li><b>One-Click Fork</b>: Start a project on mobile and finish on desktop web</li>
         <li><b>Unified Account &amp; Assets</b>: Real-time sync of projects, media, and credits</li>
-        <li><b>MCP Security Hub</b>: Approve external AI Agent logins via 2-digit verification codes</li>
+        <li><b>MCP Security Hub</b>: Approve external AI Agent logins via 2-digit verification codes on Mini Program or Web</li>
       </ul>
     </td>
     <td width="40%" align="center" valign="middle">
@@ -124,15 +126,47 @@ Gumiao supports standard **MCP (Model Context Protocol)** for collaborating with
 - **MCP Server (Streamable HTTP)**: `https://mcp.gumiaoai.com`
 - **Agent API Docs**: `https://mcp.gumiaoai.com/help`
 
-To keep user accounts secure, personal tokens are **not** listed publicly. Enable and connect in 3 steps:
+Add the server directly to any Streamable HTTP-compatible MCP client:
 
-1. Open the **Gumiao WeChat Mini Program** → **Me > More > MCP & Automation** and toggle automation on (or sign in at `https://gumiaoai.com`);
-2. Copy your user UID and MCP setup inside the app, connecting to `https://mcp.gumiaoai.com`;
-3. Approve the first-time connection using the **2-digit verification code** pushed to your Mini Program.
+```json
+{
+  "mcpServers": {
+    "gumiao": {
+      "url": "https://mcp.gumiaoai.com"
+    }
+  }
+}
+```
+
+### How to Connect (Two Ways — enable automation authorization first)
+
+To keep user accounts secure, personal tokens are **not** listed publicly. Choose either method below and send the copied instructions to your Agent:
+
+1. **Account-Level Connection (global image/video generation, asset search & publishing)**
+   - **WeChat Mini Program (`估喵Gumiao`)**: Sign in → **Me** → **`...` button** next to Share → **Connection & Privacy** → **MCP & Automation** → **Copy setup guide for Agent** (tap **Enable & Copy** if not yet enabled).
+   - **Desktop Web (`https://gumiaoai.com`)**: Sign in → top-right avatar → **Settings** → **Workspace & AI** → **Models & Automation** → **MCP & Automation** → toggle authorization on → **Copy setup guide for Agent**.
+2. **Project-Level Invite (bind directly to a specific project; outputs save automatically to it)**
+   - **WeChat Mini Program**: Open any project → tap the **MCP icon** next to the project title → tap **Confirm** in the Invite Agent dialog to copy.
+   - **Desktop Web (`https://gumiaoai.com`)**: Open any project → click **MCP** at the bottom-left of the sidebar → tap **Confirm** in the Invite Agent dialog to copy.
+
+Approve the first-time `gumiao_login` request using the **2-digit verification code** pushed to your Mini Program or Web workspace. External Agents can also upload assets generated elsewhere (e.g., local ComfyUI or third-party APIs) directly into a Gumiao project canvas via `/uploadSignature` and `/addProjectAsset`.
+
+## Transparent Pricing, BYOK & Privacy
+
+- **Zero-Markup Direct Provider Pricing**: Third-party image and video models convert official vendor rates directly into credits (**`¥1 = 10,000 pts`**) with zero markup. Pay-as-you-go top-ups start at **`¥5`** with no annual lock-in.
+- **Credits Never Expire**: All purchased credits and promotional credits **never expire**. Credits held for tasks that fail without output are automatically refunded.
+- **Go Membership (`¥9.9/mo`)**: Includes `10,000` daily bonus credits to offset same-day usage during the active membership period (refreshing daily), `3x` Agent quota, and priority rendering without restricting image/video generation concurrency.
+- **BYOK (Bring Your Own Key) for Individuals & Studios**: Connect your own official provider API keys (e.g., Volcengine Ark, Alibaba Bailian, Google AI). Compute fees, vendor volume discounts, and enterprise billing go straight through your own account with zero platform markup while keeping full access to creation lineage, multi-model canvas, cross-device sync, and MCP.
+- **Audio & Music**: Fish Audio and Google audio/music generation are **free for a limited time**.
+- **Privacy & Invoicing**: Private workspace projects are **strictly private by default** and never published without your explicit action. All outputs can be downloaded locally in original quality without watermarks. Official electronic VAT invoices are available manually via customer support.
+
+**[View Live Model Pricing →](https://gumiaoai.com/pricing)**
 
 ## Official Links & Company
 
 - **Website**: [https://gumiaoai.com](https://gumiaoai.com)
+- **Discover Community**: [https://gumiaoai.com/discover](https://gumiaoai.com/discover)
+- **Model Pricing**: [https://gumiaoai.com/pricing](https://gumiaoai.com/pricing)
 - **MCP Server**: [https://mcp.gumiaoai.com](https://mcp.gumiaoai.com) ([Docs](https://mcp.gumiaoai.com/help))
 - **Legal**: [Terms](https://gumiaoai.com/terms) · [Privacy](https://gumiaoai.com/privacy) · [Paid Service Agreement](https://gumiaoai.com/payment-agreement)
 - **Company**: Hefei Gumiao AI Technology Co., Ltd.
